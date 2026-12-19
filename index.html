@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden Peaks Residences</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('data:font/woff2;base64,u1BMAAAHDFAAAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAIgAAAAAAAAAABAAQAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAuAI2APYDAgAD//uQAAIAZ//8DAAIAEAEA//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQA==') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('data:font/woff2;base64,u1BMAAAHDFAAAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAIgAAAAAAAAAABAAQAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAuAI2APYDAgAD//uQAAIAZ//8DAAIAEAEA//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQAD//8DAAoBAQA==') format('woff2');
+  font-display: swap;
+}
+:root{
+  --navy:#294477;--peri:#475787;--lav:#b9acd8;--snow:#e8e7ee;
+  --snow:#e8e7ee;--u:min(calc(100vw/1440),calc(100vh/900));--m:min(calc(100vw/390),calc(100vh/760));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+html,body{background:#1d2f57;color:#fff;font-family:var(--sans);-webkit-font-smoothing:antialiased;height:100%}
+#stage{position:fixed;inset:0;overflow:hidden;background:#24396b}
+.layer{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;will-change:transform,opacity;transform-origin:50% 50%}
+.layer img{position:absolute;left:50%;top:50%;width:var(--iw);height:var(--ih);transform:translate(-50%,-50%);display:block;max-width:none}
+#flight{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+#trace{position:absolute;width:3u;margin-left:-1.5u;border-radius:9px;background:linear-gradient(0deg,rgba(255,226,180,.25),#fff6e6 70%,#fff);box-shadow:0 0 10u rgba(255,214,150,.9),0 0 26u rgba(255,196,120,.55);transform-origin:50% 100%;opacity:0;pointer-events:none}
+#shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,32,66,.45) 0%,rgba(20,32,66,0) 26%,rgba(20,32,66,0) 74%,rgba(20,32,66,.5) 100%)}
+#ui{position:fixed;inset:0;pointer-events:none;z-index:5}
+#ui a,#ui button{pointer-events:auto}
+#scroller{height:1040vh}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="layer" data-k="0" style="opacity:1"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152412_901ef06a-c597-4535-8085-8ac8a08beb68.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="1" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152503_26bcfbd7-42a8-4f87-86dd-382db13582c7.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="2" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152602_97a67783-cae7-4c36-b3ae-458e4c6949a0.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="3" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152505_d2b56638-548d-4a55-8c4b-aac2d9bdf57e.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="4" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_155001_c4056915-14ea-4636-9e7e-05c4fbf296a9.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="5" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152652_cbe78d90-364b-4c1e-869a-817819435823.png%2F&w=2400&q=85"></div>
+  <div class="layer" data-k="6" style="display:none"><img alt="" src="https://images.higgs.ai/?default=1&output=webp&url=%2Fhf_20261213_152510_24a549a4-c8ef-4000-88b8-059e24f5d0ed.png%2F&w=2400&q=85"></div>
+  <canvas id="flight">
+  <div id="trace"></div>
+  <div id="shade"></div>
+</div>
+<div id="ui">
+</div>
+<div id="scroller"></div>
+</body>
+</html>
